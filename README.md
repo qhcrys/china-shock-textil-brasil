@@ -26,7 +26,7 @@ O segundo achado foi o efeito moderador da exposição à China (e.g., insumos, 
 
 **Elevar as barreiras foi a preferência de 62% dos fabricantes, 60% dos representantes comerciais e 36% dos lojistas da amostra.** Entre os lojistas, a opção mais frequente foi manter as tarifas, com 40%. A redução das barreiras foi escolhida por 24% dos lojistas, 18% dos representantes e 10% dos fabricantes. A comparação mostra onde aparecem as diferenças dentro da cadeia, inclusive entre grupos com proporções parecidas de apoio a elevar barreiras.
 
-![Preferências de política comercial por ocupação. Aumentar as barreiras: 62% dos fabricantes, 60% dos representantes comerciais e 36% dos lojistas.](https://github.com/user-attachments/assets/5833e73e-2215-4101-9eaf-b3568eee77ab)
+![Preferências de política comercial por ocupação. Aumentar as barreiras: 62% dos fabricantes, 60% dos representantes comerciais e 36% dos lojistas.](https://github.com/user-attachments/assets/2cd0e601-77b9-4ed4-822d-133aa9bb613e)
 
 *Fonte: questionário da monografia, Tabela 2. Fabricantes: n = 50. Representantes comerciais: n = 72. Lojistas: n = 50.*
 
