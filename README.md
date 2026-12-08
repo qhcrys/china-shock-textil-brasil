@@ -2,44 +2,69 @@
 
 **Crystian Alex Queiroz Viana · Monografia de Relações Internacionais · FGV RI, 2025**
 
-[Página da pesquisa](https://china-shock-textil-brasil.qhcrys.chatgpt.site) · [Monografia em PDF](https://china-shock-textil-brasil.qhcrys.chatgpt.site/monografia.pdf) · [Material completo em ZIP](https://china-shock-textil-brasil.qhcrys.chatgpt.site/China_Shock_Textil_Brasil.zip)
+[Monografia em PDF](https://china-shock-textil-brasil.qhcrys.chatgpt.site/monografia.pdf) · [Página da pesquisa](https://china-shock-textil-brasil.qhcrys.chatgpt.site) · [Dados, gráficos e código em ZIP](https://china-shock-textil-brasil.qhcrys.chatgpt.site/China_Shock_Textil_Brasil.zip)
 
-O comércio com a China gera incentivos diferentes dentro de uma mesma cadeia produtiva. Esta pesquisa analisa como fabricantes, lojistas e representantes comerciais do setor têxtil brasileiro avaliam a concorrência chinesa e quais políticas de importação defendem.
+## O comércio têxtil entre Brasil e China
 
-![Preferência sobre importações têxteis chinesas. Apoiam elevar as barreiras 62% dos fabricantes, 60% dos representantes comerciais e 36% dos lojistas da amostra.](https://github.com/user-attachments/assets/5833e73e-2215-4101-9eaf-b3568eee77ab)
+Como fabricantes, lojistas e representantes comerciais do mesmo setor se posicionam sobre as barreiras à importação de produtos chineses? Para contextualizar a pergunta, o gráfico abaixo mostra as exportações e importações brasileiras de produtos têxteis no comércio com a China entre 2000 e 2024. O recorte inclui os capítulos 50 a 63 do Sistema Harmonizado.
 
-## O que apareceu nos dados
+![Barras de exportações e importações brasileiras de produtos têxteis no comércio com a China, com linha para o saldo comercial, de 2000 a 2024.](https://china-shock-textil-brasil.qhcrys.chatgpt.site/graficos/comercio-brasil-china-texteis.png)
 
-- **Preferências por ocupação.** Apoiaram elevar as barreiras 31 de 50 fabricantes, 43 de 72 representantes e 18 de 50 lojistas. Entre os lojistas, a opção mais frequente foi manter as tarifas, escolhida por 20 de 50.
-- **Exposição comercial.** Uma exposição maior à China esteve associada a menor apoio ao aumento de barreiras nos modelos ordinal e binário. A medida representa a proporção de insumos, estoque ou vendas ligados à China, conforme a ocupação.
-- **Percepções de impacto.** Nos modelos ordinais, avaliações negativas do impacto sobre a própria renda e sobre o setor estiveram associadas a posições mais protecionistas. Os resultados para ocupação e percepções variam entre especificações. Veja a [Tabela 4](https://china-shock-textil-brasil.qhcrys.chatgpt.site/resultados/modelos-com-erros-clusterizados.tex) para os coeficientes e erros-padrão.
+*Fonte: Comex Stat / Secex (MDIC). Valores em US$ correntes, FOB.*
 
-## Como a pesquisa foi feita
+## 1. As preferências comerciais variam dentro do setor
 
-O questionário online reuniu 172 respostas de três ocupações em 15 estados. A análise combinou estatística descritiva, regressão logística ordinal e regressão logística binária, com erros-padrão agrupados por município. As especificações com todos os controles usaram 156 observações completas. Com 63,4% dos participantes em São Paulo, os resultados descrevem esta amostra. O desenho transversal permite estimar associações.
+**Elevar as barreiras foi a preferência de 62% dos fabricantes, 60% dos representantes comerciais e 36% dos lojistas da amostra.** Entre os lojistas, a opção mais frequente foi manter as tarifas, com 40%. A redução das barreiras foi escolhida por 24% dos lojistas, 18% dos representantes e 10% dos fabricantes. A comparação mostra onde aparecem as diferenças dentro da cadeia, inclusive entre grupos com proporções parecidas de apoio a elevar barreiras.
 
-## Gráficos e arquivos
+![Preferências de política comercial por ocupação. Aumentar as barreiras: 62% dos fabricantes, 60% dos representantes comerciais e 36% dos lojistas.](https://github.com/user-attachments/assets/5833e73e-2215-4101-9eaf-b3568eee77ab)
 
-| Material | Arquivo |
+*Fonte: questionário da monografia, Tabela 2. Fabricantes: n = 50. Representantes comerciais: n = 72. Lojistas: n = 50.*
+
+## 2. Maior exposição à China está associada a menor apoio à proteção
+
+**A associação se manteve nos modelos ordinal e binário quando controlei pela ocupação.** Nas especificações com todos os controles, avançar uma faixa na escala de exposição esteve associado a uma razão de chances de **0,53** para uma posição mais protecionista no modelo ordinal e de **0,41** para apoiar o aumento de barreiras no modelo binário. Essas são estimativas para a amostra combinada. Os modelos estimam uma associação comum após ajustar pela ocupação, sem testar se sua magnitude varia entre as ocupações. [Tabela 4, com erros-padrão agrupados por município](https://china-shock-textil-brasil.qhcrys.chatgpt.site/resultados/modelos-com-erros-clusterizados.tex).
+
+![Relação entre exposição à China e preferência de política comercial. As barras mostram a distribuição das preferências em cada uma das seis faixas de exposição, para a amostra combinada.](https://china-shock-textil-brasil.qhcrys.chatgpt.site/graficos/exposicao-e-politica-comercial.png)
+
+*Fonte: questionário da monografia. As faixas vão de 0% a 100% de exposição. O gráfico mostra proporções observadas, antes dos ajustes das regressões.*
+
+A exposição foi medida pela parcela da atividade ligada à China em cada ocupação.
+
+| Ocupação | Como medi a exposição à China |
 | --- | --- |
-| Preferências por ocupação | [Gráfico](https://china-shock-textil-brasil.qhcrys.chatgpt.site/graficos/preferencias-por-ocupacao.png) · [CSV](https://china-shock-textil-brasil.qhcrys.chatgpt.site/dados/preferencias-por-ocupacao.csv) |
-| China no comércio exterior brasileiro, 2000–2024 | [Gráfico](https://china-shock-textil-brasil.qhcrys.chatgpt.site/graficos/china-no-comercio-brasileiro.png) · [CSV](https://china-shock-textil-brasil.qhcrys.chatgpt.site/dados/comexstat-brasil-china-2000-2024.csv) |
-| Comércio de produtos têxteis entre Brasil e China, SH 50–63 | [Gráfico](https://china-shock-textil-brasil.qhcrys.chatgpt.site/graficos/comercio-brasil-china-texteis.png) |
-| Comércio de vestuário entre Brasil e China, SH 61–62 | [Gráfico](https://china-shock-textil-brasil.qhcrys.chatgpt.site/graficos/comercio-brasil-china-vestuario.png) |
-| Exposição à China e preferência comercial | [Gráfico](https://china-shock-textil-brasil.qhcrys.chatgpt.site/graficos/exposicao-e-politica-comercial.png) |
-| Percepção de impacto sobre a renda e sobre o setor | [Gráfico](https://china-shock-textil-brasil.qhcrys.chatgpt.site/graficos/impacto-percebido-por-ocupacao.png) |
-| Regressões e teste de proporcionalidade | [Com agrupamento por município](https://china-shock-textil-brasil.qhcrys.chatgpt.site/resultados/modelos-com-erros-clusterizados.tex) · [Sem agrupamento por município](https://china-shock-textil-brasil.qhcrys.chatgpt.site/resultados/modelos-sem-erros-clusterizados.tex) · [Teste](https://china-shock-textil-brasil.qhcrys.chatgpt.site/resultados/teste-de-odds-proporcionais.tex) |
+| Fabricantes | Parcela dos insumos usados na produção que eram chineses |
+| Lojistas | Parcela estimada das vendas com produtos de origem chinesa |
+| Representantes comerciais | Parcela das vendas totais proveniente de produtos de fábricas ou importadoras chinesas |
 
-## Reproduzir os gráficos com dados públicos
+Para lojistas, a monografia descreve a parcela do estoque. O questionário e o código empregado nos modelos usam a parcela estimada nas vendas, que é a medida apresentada aqui.
 
-Baixe e descompacte o [ZIP](https://china-shock-textil-brasil.qhcrys.chatgpt.site/China_Shock_Textil_Brasil.zip). Na raiz do pacote, execute os comandos com Python 3.
+O resultado é compatível com o mecanismo das **cadeias globais de valor** discutido por Christina Anderer, Andreas Dür e Lisa Lechner. O artigo mostra por que empresas que usam insumos importados podem defender a liberalização comercial: as barreiras também encarecem aquilo que elas precisam comprar. No setor têxtil, esse mecanismo ajuda a interpretar a associação observada entre fabricantes que usam insumos chineses e, por analogia, entre lojistas e representantes cujas vendas dependem desses produtos. A pesquisa mede vínculos comerciais declarados e preferências de política, enquanto o artigo estuda integração produtiva, atuação de multinacionais e resultados de política comercial. [Anderer, Dür e Lechner (2020), *Business and Politics*](https://doi.org/10.1017/bap.2020.4).
+
+## Um resultado complementar sobre renda e setor
+
+A percepção do efeito sobre o próprio negócio também variou por ocupação. **72% dos fabricantes** avaliaram negativamente o impacto da concorrência chinesa sobre sua renda, enquanto **56% dos lojistas** avaliaram esse impacto positivamente. Nos três grupos, a proporção de avaliações negativas foi maior quando a pergunta tratava do setor como um todo.
+
+![Percepções de impacto material, sobre a própria renda, e sociotrópico, sobre o setor têxtil, comparadas por ocupação.](https://china-shock-textil-brasil.qhcrys.chatgpt.site/graficos/impacto-percebido-por-ocupacao.png)
+
+*Fonte: questionário da monografia. Impacto material diz respeito à própria renda. Impacto sociotrópico diz respeito ao setor como um todo.*
+
+## Métodos, dados e reprodução
+
+O questionário online reuniu **172 respostas em 15 estados**, com 63,4% dos participantes em São Paulo. A análise combinou estatística descritiva, regressão logística ordinal e regressão logística binária. As especificações com todos os controles usaram 156 observações completas. O desenho transversal permite examinar associações nesta amostra.
+
+- [Contagens da preferência comercial por ocupação em CSV](https://china-shock-textil-brasil.qhcrys.chatgpt.site/dados/preferencias-por-ocupacao.csv)
+- [Brasil e China no comércio exterior, série agregada do Comex Stat em CSV](https://china-shock-textil-brasil.qhcrys.chatgpt.site/dados/comexstat-brasil-china-2000-2024.csv)
+- [Resultados das regressões sem agrupamento](https://china-shock-textil-brasil.qhcrys.chatgpt.site/resultados/modelos-sem-erros-clusterizados.tex) e [teste de proporcionalidade](https://china-shock-textil-brasil.qhcrys.chatgpt.site/resultados/teste-de-odds-proporcionais.tex)
+- [Script em Python para reproduzir dois gráficos](https://china-shock-textil-brasil.qhcrys.chatgpt.site/scripts/gerar_graficos.py)
+
+Depois de baixar e descompactar o [pacote completo](https://china-shock-textil-brasil.qhcrys.chatgpt.site/China_Shock_Textil_Brasil.zip), rode os comandos na raiz do pacote com Python 3.
 
 ```sh
 python -m pip install -r requirements.txt
 python scripts/gerar_graficos.py
 ```
 
-O script regenera os gráficos de preferências por ocupação e de participação da China no comércio brasileiro. Os demais gráficos e as tabelas são resultados publicados da análise original. Os microdados e comentários livres dos participantes são privados. Consulte [as fontes, os campos e os limites de reprodução](https://china-shock-textil-brasil.qhcrys.chatgpt.site/#materiais).
+O script regenera os gráficos de preferências por ocupação e de participação da China no comércio brasileiro. Os microdados e comentários livres dos participantes são privados.
 
 ## Como citar
 
