@@ -1,4 +1,4 @@
-# China Shock e o setor têxtil brasileiro
+# _CHINA SHOCK_: O IMPACTO NAS PREFERÊNCIAS DE POLÍTICA COMERCIAL DO SETOR TÊXTIL BRASILEIRO, UMA ANÁLISE INTRASSETORIAL 
 
 **Crystian Alex Queiroz Viana · Monografia de Relações Internacionais · FGV RI, 2025**
 
@@ -6,11 +6,21 @@
 
 ## O comércio têxtil entre Brasil e China
 
-Como fabricantes, lojistas e representantes comerciais do mesmo setor se posicionam sobre as barreiras à importação de produtos chineses? Para contextualizar a pergunta, o gráfico abaixo mostra as exportações e importações brasileiras de produtos têxteis no comércio com a China entre 2000 e 2024. O recorte inclui os capítulos 50 a 63 do Sistema Harmonizado.
+Os efeitos da rápida ascensão da China no comércio internacional é um ótimo exemplo do dilema primordial da Economia Política Internacional. Ao mesmo tempo que gerou benefícios econômicos para a comunidade internacional, por meio da deflação nos bens de consumo e a expansão do mercado global, também impôs custos concentradores para parcela das indústrias domésticas de seus parceiros comerciais, que por sua vez, passaram a se mobilizar politicamente para conter a competição - principalmente advogando pelo aumento de barreiras tarifárias e não tarifárias, ou mesmo novos incentivos a indústria local
+comercial.
+
+No Brasil, esse processo intensificou a primarização das exportações, beneficiando setores agroexportadores e fragilizando os voltados ao mercado interno, entre os quais o setor têxtil. Essa 
+indústria apresenta três características tradicionais de um setor demandante de proteção: uso intensivo de mão de obra, alta exposição a importações e concentração regional da produção.
 
 ![Barras de exportações e importações brasileiras de produtos têxteis no comércio com a China, com linha para o saldo comercial, de 2000 a 2024.](https://china-shock-textil-brasil.qhcrys.chatgpt.site/graficos/comercio-brasil-china-texteis.png)
-
 *Fonte: Comex Stat / Secex (MDIC). Valores em US$ correntes, FOB.*
+
+Esse foi o pano de fundo para a pergunta do meu TCC: qual o impacto do _china shock_ nas preferências de política comercial do setor têxtil brasileiro?
+
+Com base em um _survey_ aplicado a fabricantes, lojistas e representantes comerciais do setor têxtil brasileiro, verificou-se uma clivagem intrassetorial explicada pelos diferentes incentivos econômicos e impactos do choque comercial na renda desses agentes. Enquanto fabricantes mostraram-se mais propensos ao protecionismo contra a China, lojistas e representantes apresentaram maior propensão a posições não protecionistas comparativamente.
+
+O segundo achado foi o efeito moderador da exposição à China (e.g., insumos, estoque de produtos acabados e representação comercial de fábricas chinesesas ou importadoras) as percepções negativas materiais e sociotrópicas, estas associadas a maior apoio ao protecionismo.
+
 
 ## 1. As preferências comerciais variam dentro do setor
 
@@ -36,13 +46,11 @@ A exposição foi medida pela parcela da atividade ligada à China em cada ocupa
 | Lojistas | Parcela estimada das vendas com produtos de origem chinesa |
 | Representantes comerciais | Parcela das vendas totais proveniente de produtos de fábricas ou importadoras chinesas |
 
-Para lojistas, a monografia descreve a parcela do estoque. O questionário e o código empregado nos modelos usam a parcela estimada nas vendas, que é a medida apresentada aqui.
-
 O resultado é compatível com o mecanismo das **cadeias globais de valor** discutido por Christina Anderer, Andreas Dür e Lisa Lechner. O artigo mostra por que empresas que usam insumos importados podem defender a liberalização comercial: as barreiras também encarecem aquilo que elas precisam comprar. No setor têxtil, esse mecanismo ajuda a interpretar a associação observada entre fabricantes que usam insumos chineses e, por analogia, entre lojistas e representantes cujas vendas dependem desses produtos. A pesquisa mede vínculos comerciais declarados e preferências de política, enquanto o artigo estuda integração produtiva, atuação de multinacionais e resultados de política comercial. [Anderer, Dür e Lechner (2020), *Business and Politics*](https://doi.org/10.1017/bap.2020.4).
 
-## Um resultado complementar sobre renda e setor
+## Um resultado complementar sobre renda e setor - percepções materiais x sociotrópicas
 
-A percepção do efeito sobre o próprio negócio também variou por ocupação. **72% dos fabricantes** avaliaram negativamente o impacto da concorrência chinesa sobre sua renda, enquanto **56% dos lojistas** avaliaram esse impacto positivamente. Nos três grupos, a proporção de avaliações negativas foi maior quando a pergunta tratava do setor como um todo.
+A percepção do efeito sobre o próprio negócio (percepção material) também variou por ocupação. **72% dos fabricantes** avaliaram negativamente o impacto da concorrência chinesa sobre sua renda, enquanto **56% dos lojistas** avaliaram esse impacto positivamente. Nos três grupos, a proporção de avaliações negativas foi maior quando a pergunta tratava do setor como um todo (percepção sociotrópica).
 
 ![Percepções de impacto material, sobre a própria renda, e sociotrópico, sobre o setor têxtil, comparadas por ocupação.](https://china-shock-textil-brasil.qhcrys.chatgpt.site/graficos/impacto-percebido-por-ocupacao.png)
 
