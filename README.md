@@ -30,6 +30,21 @@ O segundo achado foi o efeito moderador da exposição à China (e.g., insumos, 
 
 *Fonte: questionário da monografia, Tabela 2. Fabricantes: n = 50. Representantes comerciais: n = 72. Lojistas: n = 50.*
 
+### O que mostram as regressões
+
+Os modelos consideram simultaneamente a ocupação, a exposição à China e as avaliações do impacto da concorrência chinesa sobre a **própria renda** (percepção material) e sobre **o setor têxtil** (percepção sociotrópica).
+
+| Comparação | Ordinal reduzido | Ordinal geral | Binário reduzido | Binário geral |
+| --- | ---: | ---: | ---: | ---: |
+| Lojistas em relação a fabricantes | **0,33** | 0,38 | **0,22** | **0,23** |
+| Representantes em relação a fabricantes | 0,57 | 0,39 | **0,23** | **0,04** |
+| Percepção negativa sobre a própria renda em relação à positiva | **3,13** | **2,86** | 2,09 | 1,87 |
+| Percepção negativa sobre o setor em relação à positiva | **2,85** | **3,20** | 1,92 | **2,07** |
+
+*Razões de chances (OR), com p < 0,05 em negrito. O modelo ordinal distingue reduzir, manter e elevar as barreiras. O binário compara elevar as barreiras com manter ou reduzir. Os modelos reduzidos usam 172 observações e os gerais, 156. Erros-padrão agrupados por município.* [Tabela 4 da monografia](https://china-shock-textil-brasil.qhcrys.chatgpt.site/resultados/modelos-com-erros-clusterizados.tex).
+
+A evidência da **clivagem dentro do setor** foi mais consistente nos modelos binários. Mesmo com os controles, lojistas e representantes tiveram menor apoio a elevar as barreiras do que fabricantes, com razões de chances de **0,23** e **0,04**, respectivamente. No modelo ordinal, apenas a diferença entre lojistas e fabricantes atingiu significância, na especificação reduzida. As duas percepções negativas estiveram associadas a posições mais protecionistas nos modelos ordinais. No binário geral, a associação foi estatisticamente significativa para a percepção sobre o setor.
+
 ## 2. Maior exposição à China está associada a menor apoio à proteção
 
 **A associação se manteve nos modelos ordinal e binário quando controlei pela ocupação.** Nas especificações com todos os controles, avançar uma faixa na escala de exposição esteve associado a uma razão de chances de **0,53** para uma posição mais protecionista no modelo ordinal e de **0,41** para apoiar o aumento de barreiras no modelo binário. Essas são estimativas para a amostra combinada. Os modelos estimam uma associação comum após ajustar pela ocupação, sem testar se sua magnitude varia entre as ocupações. [Tabela 4, com erros-padrão agrupados por município](https://china-shock-textil-brasil.qhcrys.chatgpt.site/resultados/modelos-com-erros-clusterizados.tex).
